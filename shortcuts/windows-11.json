@@ -1,0 +1,27 @@
+{
+  "app": "Windows 11",
+  "platform": "Windows",
+  "source": "https://support.microsoft.com/en-us/accessibility/windows/keyboard-shortcuts-in-windows",
+  "shortcuts": [
+    { "keys": "Win + E", "action": "Open File Explorer" },
+    { "keys": "Win + L", "action": "Lock the computer" },
+    { "keys": "Win + D", "action": "Display and hide the desktop" },
+    { "keys": "Win + I", "action": "Open Settings" },
+    { "keys": "Win + R", "action": "Open the Run dialog box" },
+    { "keys": "Win + S", "action": "Open search" },
+    { "keys": "Win + V", "action": "Open clipboard history" },
+    { "keys": "Win + Shift + S", "action": "Select a region of the screen to capture a screenshot to the clipboard" },
+    { "keys": "Win + Tab", "action": "Open Task View" },
+    { "keys": "Win + Left arrow", "action": "Snap the window to the left side of the screen" },
+    { "keys": "Win + Right arrow", "action": "Snap the window to the right side of the screen" },
+    { "keys": "Win + Up arrow", "action": "Maximize the active window" },
+    { "keys": "Win + Down arrow", "action": "Minimize the active window" },
+    { "keys": "Alt + Tab", "action": "Switch between open windows" },
+    { "keys": "Ctrl + Shift + Esc", "action": "Open Task Manager" },
+    { "keys": "Win + X", "action": "Open the Quick Link menu" },
+    { "keys": "Win + A", "action": "Open the Windows 11 action center" },
+    { "keys": "Win + N", "action": "Open notification center and calendar" },
+    { "keys": "Win + PrtScn", "action": "Capture a full screen screenshot and save it to the Screenshots subfolder of the Pictures folder" },
+    { "keys": "Alt + F4", "action": "Close the active window. If no windows are open, prompt to shutdown" }
+  ]
+}
